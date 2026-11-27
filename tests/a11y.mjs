@@ -52,6 +52,23 @@ for (const path of PAGES) {
 }
 
 await browser.close();
+
+// Reflow: 320 CSS px is the narrowest viewport WCAG 2.2 1.4.10 asks about.
+const narrow = await chromium.launch();
+const mobile = await narrow.newPage({ viewport: { width: 320, height: 640 } });
+for (const path of PAGES) {
+  await mobile.goto(`http://127.0.0.1:4173/${path}`, { waitUntil: "load" });
+  const overflow = await mobile.evaluate(
+    () => document.documentElement.scrollWidth - document.documentElement.clientWidth,
+  );
+  if (overflow > 1) {
+    failures += 1;
+    console.log(`FAIL reflow ${path} — ${overflow}px horizontal overflow at 320px`);
+  } else {
+    console.log(`PASS reflow ${path} — no horizontal overflow at 320px`);
+  }
+}
+await narrow.close();
 server.close();
 
 if (failures > 0) {
