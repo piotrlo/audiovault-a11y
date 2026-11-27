@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AudioVault — One-tap playback for Obsidian notes</title>
+  <meta name="description" content="Tap the headphones icon to hear your Obsidian note. Save an MP3 for offline listening.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="wrap">
+    <a href="#main">Skip to main content</a>
+    <nav aria-label="Main">
+      <ul class="link-list">
+        <li><a href="index.html" aria-current="page">AudioVault</a></li>
+        <li><a href="index.html#setup">Setup</a></li>
+        <li><a href="pricing.html">Costs</a></li>
+        <li><a href="accessibility.html">Accessibility</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="wrap" tabindex="-1">
+    <p>An Obsidian plugin</p>
+    <h1>Tap the headphones. Hear your note.</h1>
+    <p>AudioVault reads your Obsidian notes aloud. Keep an MP3 for when you’re offline.</p>
+    <ul class="link-list">
+      <li><a href="https://community.obsidian.md/plugins/audio-vault">Get AudioVault for Obsidian</a></li>
+      <li><a href="#setup">Read the setup</a></li>
+    </ul>
+    <p>Free plugin. Generating audio requires a Cartesia account.</p>
+
+    <figure>
+      <figcaption id="demo-caption">Desktop demo · 27 seconds</figcaption>
+      <video controls playsinline preload="none" width="280" height="174"
+        aria-labelledby="demo-caption" src="media/audiovault-demo.mp4" poster="media/audiovault-demo-poster.jpg">
+        <track kind="captions" src="media/audiovault-demo-en.vtt" srclang="en" label="English" default>
+        <p><a href="media/audiovault-demo.mp4">Download the AudioVault desktop demo (MP4)</a></p>
+      </video>
+      <p><a href="#transcript">Read the desktop demo transcript</a></p>
+    </figure>
+
+    <section>
+      <h2 id="transcript" tabindex="-1">Desktop demo transcript</h2>
+      <div class="transcript">
+        <p>Your next great listen might already be in your vault.</p>
+        <p>Open the command palette and choose AudioVault: Play Pause Current Note.</p>
+        <p>At sunrise, Lisbon is yours. Follow the tram tracks downhill. Find a bakery with the lights on, and order whatever just came out of the oven.</p>
+        <p>Keep the MP3 in your vault. Click the headphones to replay it, even offline.</p>
+        <p>Bring your own Cartesia key. No AudioVault subscription.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2 id="setup" tabindex="-1">Set it up in Obsidian</h2>
+      <ol>
+        <li>
+          <h3>Install the plugin</h3>
+          <p>Open <a href="https://community.obsidian.md/plugins/audio-vault">AudioVault in Obsidian Community</a> and select Add to Obsidian. For manual installation, get the files from <a href="https://github.com/piotrlo/obsidian-audio-vault/releases">GitHub releases</a> and follow the <a href="https://github.com/piotrlo/obsidian-audio-vault#installation">installation guide on GitHub</a>.</p>
+        </li>
+        <li>
+          <h3>Add your Cartesia key</h3>
+          <p>Sign in to <a href="https://play.cartesia.ai/keys">Cartesia</a>, create an API key and paste it into AudioVault settings.</p>
+        </li>
+        <li>
+          <h3>Play a note</h3>
+          <p>Open a note and tap the headphones icon. AudioVault starts playing as soon as the first part is ready.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Why I use Cartesia</h2>
+      <p>I picked Cartesia because the voices sound natural to me and my notes start playing quickly. The $5/month Pro plan covers the notes I listen to.</p>
+      <p><a href="pricing.html">See Cartesia plans and costs</a></p>
+
+      <h3>Hear five Cartesia voices</h3>
+      <ul class="samples">
+        <li>
+          <figure>
+            <figcaption id="skylar">“Something in the Dark” — a voice timbre demonstration by Skylar (American English).</figcaption>
+            <audio controls preload="none" aria-labelledby="skylar"
+              src="https://www.cartesia.ai/_astro/018_en_US_Skylar.B-DOwRXj.mp3"></audio>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <figcaption id="gemma">“The Stolen Diary” — a voice timbre demonstration by Gemma (British English).</figcaption>
+            <audio controls preload="none" aria-labelledby="gemma"
+              src="https://www.cartesia.ai/_astro/085_en_GB_Gemma.BdGwvO5A.mp3"></audio>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <figcaption id="ella">“Evening in the Blue Mountains” — a voice timbre demonstration by Ella (Australian English).</figcaption>
+            <audio controls preload="none" aria-labelledby="ella"
+              src="https://www.cartesia.ai/_astro/080_en_AU_Ella.BszbFzfu.mp3"></audio>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <figcaption id="archie">“Stranded on the Motorway” — a voice timbre demonstration by Archie (British English).</figcaption>
+            <audio controls preload="none" aria-labelledby="archie"
+              src="https://www.cartesia.ai/_astro/013_en_GB_Archie.L2oYeOVQ.mp3"></audio>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <figcaption id="daniel">“Delivery Update” — a voice timbre demonstration by Daniel (American English).</figcaption>
+            <audio controls preload="none" aria-labelledby="daniel"
+              src="https://www.cartesia.ai/_astro/016_en_US_Daniel.DOXoH5wn.mp3"></audio>
+          </figure>
+        </li>
+      </ul>
+      <p><a href="https://www.cartesia.ai/voice-generator">More voice previews on Cartesia</a></p>
+    </section>
+
+    <section>
+      <h2>Save an MP3 for offline listening</h2>
+      <p>Use the download command to save audio without playing it. To listen on another device, sync the note and its MP3 before going offline, then open the note and tap the headphones icon.</p>
+      <h3>What gets sent to Cartesia</h3>
+      <p>To generate audio, AudioVault sends the readable text of the open note directly to Cartesia over the internet. Playing a saved MP3 needs no account, key or connection and uses no credits.</p>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <nav aria-labelledby="sitemap">
+      <h2 id="sitemap">Site map</h2>
+      <ul class="link-list">
+        <li><a href="index.html" aria-current="page">AudioVault</a></li>
+        <li><a href="index.html#setup">Setup</a></li>
+        <li><a href="pricing.html">Costs</a></li>
+        <li><a href="accessibility.html">Accessibility</a></li>
+        <li><a href="https://github.com/piotrlo/obsidian-audio-vault">Source code (external)</a></li>
+      </ul>
+    </nav>
+    <h2>Data and privacy</h2>
+    <p>To generate audio, AudioVault sends the readable text of the open note directly to Cartesia over the internet. Playing a saved MP3 needs no account, key or connection and uses no credits.</p>
+    <p>WCAG 2.2 Level AA is the target. Last reviewed: <time datetime="2026-11-27">27 November 2026</time>. <a href="accessibility.html">Accessibility statement</a></p>
+  </footer>
+</body>
+</html>

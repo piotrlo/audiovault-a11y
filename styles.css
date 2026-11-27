@@ -1,0 +1,123 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 100%;
+}
+
+body {
+  margin: 0;
+  background: #fff;
+  color: #000;
+  font: 1rem/1.5 system-ui, sans-serif;
+  overflow-wrap: anywhere;
+}
+
+.wrap {
+  inline-size: min(100% - 2rem, 70ch);
+  margin-inline: auto;
+  padding-block: 1rem;
+}
+
+main,
+footer {
+  border-block-start: 1px solid currentColor;
+}
+
+section {
+  margin-block: 2rem;
+}
+
+figure,
+blockquote {
+  margin-inline: 0;
+}
+
+/* Media: natywne odtwarzacze, bez ozdobników */
+video,
+audio {
+  display: block;
+  inline-size: 100%;
+  margin-block-start: .5rem;
+}
+
+video {
+  block-size: auto;
+  border: 1px solid currentColor;
+}
+
+video::cue {
+  color: #fff;
+  background-color: #000;
+}
+
+audio {
+  min-block-size: 44px;
+}
+
+/* Linki: w treści zostają w linii, cele dotykowe rosną tylko w nawigacji */
+a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .15em;
+}
+
+.link-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 .5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.link-list a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 44px;
+  min-inline-size: 44px;
+  padding-inline: .25rem;
+}
+
+[aria-current="page"] {
+  font-weight: 700;
+}
+
+/* Skip link: zawsze widoczny, nie ukrywamy go przed nikim */
+a[href="#main"] {
+  display: inline-block;
+  min-block-size: 44px;
+  padding-block: .5rem;
+  font-weight: 700;
+}
+
+:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+@media (prefers-contrast: more) {
+  a {
+    text-decoration-thickness: 2px;
+  }
+
+  :focus-visible {
+    outline-width: 3px;
+  }
+}
+
+@media (forced-colors: active) {
+  :focus-visible {
+    outline-color: Highlight;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

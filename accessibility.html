@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Accessibility statement — AudioVault</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="wrap">
+    <a href="#main">Skip to main content</a>
+    <nav aria-label="Main">
+      <ul class="link-list">
+        <li><a href="index.html">AudioVault</a></li>
+        <li><a href="index.html#setup">Setup</a></li>
+        <li><a href="pricing.html">Costs</a></li>
+        <li><a href="accessibility.html" aria-current="page">Accessibility</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="wrap" tabindex="-1">
+    <h1>Accessibility statement for AudioVault</h1>
+    <p>Last reviewed: <time datetime="2026-11-27">27 November 2026</time>.</p>
+
+    <section>
+      <h2>Scope and conformance status</h2>
+      <p>This statement covers three pages of the AudioVault website: the home page (index.html), the costs page (pricing.html), and this accessibility statement (accessibility.html).</p>
+      <p>This site is self-assessed against Web Content Accessibility Guidelines (WCAG) 2.2 Level AA, which is identical to ISO/IEC 40500:2025 and to clause 9 of EN 301 549 V4.1.1. We report conformance for these three pages as a whole.</p>
+      <p>Automated checks pass with no violations. Items that automated tools cannot judge - reading order, clarity of labels, usefulness of link text - were reviewed manually on desktop with a keyboard and at 400% zoom.</p>
+    </section>
+
+    <section>
+      <h2>Known limitations</h2>
+      <ul>
+        <li>The Cartesia voice samples demonstrate voice timbre. Each sample has a text description, but full transcripts are not available. The descriptions do not convey all of the spoken content.</li>
+        <li>The desktop demo has English captions and an on-page transcript.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Assessment methods</h2>
+      <p>Local checks include axe, pa11y, Lighthouse, and HTML validation with the Nu HTML Checker. Keyboard navigation was checked in Chrome. Manual keyboard and VoiceOver testing are part of the full assessment and have not yet been completed. Automated checks alone do not establish conformance.</p>
+    </section>
+
+    <section>
+      <h2>Feedback and contact</h2>
+      <p>If you encounter an accessibility barrier on this website, open an issue at <a href="https://github.com/piotrlo/audiovault-a11y/issues">github.com/piotrlo/audiovault-a11y/issues</a> or write to <a href="https://github.com/piotrlo/obsidian-audio-vault/issues">the plugin issue tracker</a>. We aim to answer within 14 days and are committed to removing accessibility barriers.</p>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <nav aria-labelledby="sitemap">
+      <h2 id="sitemap">Site map</h2>
+      <ul class="link-list">
+        <li><a href="index.html">AudioVault</a></li>
+        <li><a href="index.html#setup">Setup</a></li>
+        <li><a href="pricing.html">Costs</a></li>
+        <li><a href="accessibility.html" aria-current="page">Accessibility</a></li>
+        <li><a href="https://github.com/piotrlo/obsidian-audio-vault">Source code (external)</a></li>
+      </ul>
+    </nav>
+    <h2>Data and privacy</h2>
+    <p>To generate audio, AudioVault sends the readable text of the open note directly to Cartesia over the internet. Playing a saved MP3 needs no account, key or connection and uses no credits.</p>
+    <p>WCAG 2.2 Level AA is the target. Last reviewed: <time datetime="2026-11-27">27 November 2026</time>. <a href="accessibility.html">Accessibility statement</a></p>
+  </footer>
+</body>
+</html>
